@@ -25,4 +25,4 @@
 
 Troubleshoot: <br />
 Problem: "channel 3: open failed: connect failed: Connection refused" <br />
-Solution: change port number in step-6 and step-7 <br />
+Solution: change port number in step-6 and step-7 and again run the link in step-6 generated from step-6 <br />
