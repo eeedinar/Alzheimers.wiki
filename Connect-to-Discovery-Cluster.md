@@ -1,5 +1,5 @@
 # SSH to Discovery:
-1. Open Terminal and run - <br /> 
+1. Open Terminal and run - <user-id> is the NUID <br /> 
 `ssh <user-id>@login.discovery.neu.edu`
 
 2. Allocate time for 24 hours - <br />
