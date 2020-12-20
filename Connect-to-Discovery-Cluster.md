@@ -3,7 +3,7 @@
 `ssh <user-id>@login.discovery.neu.edu`
 
 2. Allocate time for 24 hours - <br />
-`srun --partition=short  --nodes=1 --ntasks=1 --cpus-per-task 1 --pty --export=ALL --mem=128G --time=24:00:00 /bin/bash`
+`srun --partition=short  --nodes=2 --ntasks=1 --cpus-per-task 1 --pty --export=ALL --mem=128G --time=24:00:00 /bin/bash`
 
 3. Now, you can check that your job is running and note **NODELIST(REASON)** number ex. c0406 <br />
 `squeue -u $USER`
