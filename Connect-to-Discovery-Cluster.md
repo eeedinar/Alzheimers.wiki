@@ -17,10 +17,10 @@
 6. Run Jupyter lab at port **9087** <br />
 `jupyter-lab --no-browser --ip=0.0.0.0 --port=9087`
 
-7. Open a new Terminal and run : here **9087** (from step-6) is the port number and **c0406** (from step-3) is the compute node <br />
+7. Open a new Terminal and run : here **9087** (from step-6) is the port number and **c0406** (from step-3) is the compute node and leave it opened <br />
 `ssh -L 9087:c0406:9087 <user-id>@login.discovery.neu.edu`
 
-8. Open the link shown in step-6 <br />
+8. Go back to step-6 terminal and open the link shown in step-6 <br />
 `http://127.0.0.1:9087/?token=630543dd2713df009815dd546830f33b8a156ecbb47b2f00`
 
 Troubleshoot: <br />
