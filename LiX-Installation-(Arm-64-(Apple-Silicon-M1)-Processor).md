@@ -27,7 +27,7 @@
 `pip3 install --no-deps fabio`
 
 #### install conda packages
-`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl `
+`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn tqdm jupyterlab ipympl `
 
 ####  download [py4xs](https://github.com/NSLS-II-LIX/py4xs)
 download the py4xs folder to the location where you load your h5 from in python
