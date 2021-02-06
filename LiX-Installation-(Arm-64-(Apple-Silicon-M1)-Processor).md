@@ -32,4 +32,4 @@
 ####  download [py4xs](https://github.com/NSLS-II-LIX/py4xs)
 download the py4xs folder to the location where you load your h5 from in python
 
-Written on Feb 05, 2020
+Written on Feb 05, 2021
