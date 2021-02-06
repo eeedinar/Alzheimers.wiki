@@ -18,7 +18,7 @@
 `conda create -n py38 python=3.8.6 -y && conda activate py38`
 
 #### install packages check 
-(node >=14, npm>=6, gcc>= clang version 12.0.0)
+(node >=14, npm>=6, gcc>= clang version 12.0.0) <br />
 `node -v` <br />
 `npm -v ` <br />
 `gcc -v` <br />
