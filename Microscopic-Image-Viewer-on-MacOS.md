@@ -4,3 +4,7 @@
 4. Download [ImageJ Fiji](https://imagej.net/Fiji/Downloads)
 5. Copy ImageJ Fiji from the Downloads Folder to the Applications Folder
 6. Right Click Fiji > Show Package Contents > Go to Plugins > Paste the OlympusViewer-VerLatest Folder.
+
+
+# Install Virtual Windows
+1. Download [Windows 10 on ARM Insider Preview ](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewARM64)
