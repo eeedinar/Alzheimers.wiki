@@ -7,4 +7,4 @@
 
 
 # Install Virtual Windows
-1. Download [Windows 10 on ARM Insider Preview ](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewARM64)
+1. Sign in and Download [Windows 10 on ARM Insider Preview ](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewARM64)
