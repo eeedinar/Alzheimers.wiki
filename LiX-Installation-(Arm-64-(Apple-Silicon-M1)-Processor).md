@@ -31,7 +31,7 @@
 `conda install -c anaconda sympy`
 
 #### more packages to generate report
-`conda install -c conda-forge fpdf` <br />
+`conda install -c conda-forge fpdf fpdf2` <br />
 `conda install -c plotly plotly` <br />
 `pip3 install -U kaleido` <br />
 
