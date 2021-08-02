@@ -30,6 +30,9 @@
 `conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors ` <br />
 `conda install -c anaconda sympy`
 
+#### install more pip packages
+`pip3 install pystackreg`
+
 #### more packages to generate report
 `conda install -c conda-forge fpdf fpdf2` <br />
 `conda install -c plotly plotly` <br />
