@@ -27,7 +27,7 @@
 `pip3 install --no-deps fabio`
 
 #### install conda packages
-`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors ` <br />
+`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors tifffile` <br />
 `conda install -c anaconda sympy`
 
 #### install more pip packages
