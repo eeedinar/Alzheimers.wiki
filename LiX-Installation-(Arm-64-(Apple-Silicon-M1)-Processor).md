@@ -25,6 +25,7 @@
 
 #### install pip packages
 `pip3 install --no-deps fabio`
+`pip3 install py4xs`
 
 #### install conda packages
 `conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors tifffile` <br />
@@ -38,7 +39,7 @@
 `conda install -c plotly plotly` <br />
 `pip3 install -U kaleido` <br />
 
-####  download [py4xs](https://github.com/NSLS-II-LIX/py4xs)
+#### DO NOT NEED THESE if you can install py4xs package download [py4xs](https://github.com/NSLS-II-LIX/py4xs)
 download the py4xs folder to the location where you load your h5 from in python
 
 Written on Feb 05, 2021
