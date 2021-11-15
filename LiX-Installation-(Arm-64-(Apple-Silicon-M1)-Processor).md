@@ -25,7 +25,7 @@
 
 #### install pip packages
 `pip3 install --no-deps fabio`
-`pip3 install py4xs`
+`pip3 install py4xs hdf5plugin`
 
 #### install conda packages
 `conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors tifffile` <br />
