@@ -32,7 +32,7 @@
 `conda install -c anaconda sympy`
 
 #### install more pip packages
-`pip3 install pystackreg dash`
+`pip3 install pystackreg dash plotly`
 
 #### more packages to generate report
 `conda install -c conda-forge fpdf fpdf2` <br />
