@@ -32,7 +32,7 @@
 `conda install -c anaconda sympy`
 
 #### install more pip packages
-`pip3 install pystackreg dash jupyterlab-dash plotly`
+`pip3 install biopython pystackreg dash jupyterlab-dash plotly`
 
 ### jupyterlab 
 `jupyter labextension install jupyterlab-plotly`
