@@ -42,6 +42,9 @@
 `conda install -c plotly plotly` <br />
 `pip3 install -U kaleido` <br />
 
+#### install pyroch
+`pip install --pre torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/nightly/cpu`
+
 #### DO NOT NEED THESE if you can install py4xs package download [py4xs](https://github.com/NSLS-II-LIX/py4xs)
 download the py4xs folder to the location where you load your h5 from in python
 
