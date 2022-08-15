@@ -24,7 +24,7 @@
 `gcc -v` <br />
 
 #### install pip packages
-`pip3 install --no-deps fabio`
+`pip3 install --no-deps fabio`  <br />
 `pip3 install py4xs hdf5plugin`
 
 #### install conda packages
