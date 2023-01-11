@@ -23,15 +23,14 @@
 `npm -v ` <br />
 `gcc -v` <br />
 
-#### install pip packages
-`pip3 install --no-deps fabio`  <br />
-`pip3 install py4xs hdf5plugin`
-
 #### install conda packages
 `conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors tifffile dask-image` <br />
 `conda install -c anaconda sympy`
 
-#### install more pip packages
+
+#### install pip packages
+`pip3 install --no-deps fabio`  <br />
+`pip3 install py4xs hdf5plugin` <br />
 `pip3 install pystackreg dash jupyterlab-dash plotly biopython nglview `
 
 ### jupyterlab 
