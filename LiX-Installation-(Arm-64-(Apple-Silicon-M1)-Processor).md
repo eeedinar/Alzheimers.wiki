@@ -24,24 +24,11 @@
 `gcc -v` <br />
 
 #### install conda packages
-`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors tifffile dask-image`
+`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn pypdf2 mplcursors tifffile dask-image fpdf fpdf2`
 
 #### install pip packages
 `pip3 install --no-deps fabio`  <br />
-`pip3 install py4xs hdf5plugin` <br />
-`pip3 install pystackreg dash jupyterlab-dash plotly biopython nglview `
-
-### jupyterlab 
-`jupyter labextension install jupyterlab-plotly` <br />
-`jupyter labextension install @jupyter-widgets/jupyterlab-manager` <br />
-`jupyter labextension install jupyter-matplotlib` <br />
-`jupyter nbextension enable --py widgetsnbextension` <br />
-
-
-#### more packages to generate report
-`conda install -c conda-forge fpdf fpdf2` <br />
-`conda install -c plotly plotly` <br />
-`pip3 install -U kaleido` <br />
+`pip3 install py4xs hdf5plugin ipywidgets jupyterlab ipympl plotly biopython nglview pystackreg` <br />
 
 #### install pyroch
 `pip install --pre torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/nightly/cpu`
