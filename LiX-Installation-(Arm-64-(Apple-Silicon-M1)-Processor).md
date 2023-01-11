@@ -33,5 +33,8 @@
 #### install pyroch
 `pip install --pre torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/nightly/cpu`
 
+######### CAUTION!
+#### remove the environment
+`conda env remove -n py38`
 
 First written on Feb 05, 2021
