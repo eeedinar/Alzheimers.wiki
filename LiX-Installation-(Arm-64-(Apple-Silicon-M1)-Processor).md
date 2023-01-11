@@ -32,7 +32,11 @@
 `pip3 install pystackreg dash jupyterlab-dash plotly biopython nglview `
 
 ### jupyterlab 
-`jupyter labextension install jupyterlab-plotly`
+`jupyter labextension install jupyterlab-plotly` <br />
+`jupyter labextension install @jupyter-widgets/jupyterlab-manager` <br />
+`jupyter labextension install jupyter-matplotlib` <br />
+`jupyter nbextension enable --py widgetsnbextension` <br />
+
 
 #### more packages to generate report
 `conda install -c conda-forge fpdf fpdf2` <br />
