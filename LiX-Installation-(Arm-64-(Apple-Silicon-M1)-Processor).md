@@ -24,9 +24,7 @@
 `gcc -v` <br />
 
 #### install conda packages
-`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors tifffile dask-image` <br />
-`conda install -c anaconda sympy`
-
+`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn jupyterlab ipympl pypdf2 mplcursors tifffile dask-image`
 
 #### install pip packages
 `pip3 install --no-deps fabio`  <br />
