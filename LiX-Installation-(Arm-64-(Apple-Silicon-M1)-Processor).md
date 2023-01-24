@@ -31,7 +31,7 @@
 `pip3 install py4xs hdf5plugin ipywidgets jupyterlab ipympl plotly biopython nglview pystackreg` <br />
 
 #### install pyroch
-`conda install -y -c pytorch pytorch torchvision torchaudio` <br />
+`pip3 install torch torchvision torchaudio` <br />
 
 ######### CAUTION!
 #### remove the environment
