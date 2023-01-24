@@ -26,12 +26,12 @@
 #### install conda packages
 `conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn pypdf2 mplcursors tifffile dask-image fpdf fpdf2`
 
+#### install pyroch
+`conda install pytorch torchvision torchaudio -c pytorch`
+
 #### install pip packages
 `pip3 install --no-deps fabio`  <br />
 `pip3 install py4xs hdf5plugin ipywidgets jupyterlab ipympl plotly biopython nglview pystackreg` <br />
-
-#### install pyroch
-`conda install pytorch torchvision torchaudio -c pytorch`
 
 ######### CAUTION!
 #### remove the environment
