@@ -27,7 +27,7 @@
 `conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn pypdf2 mplcursors tifffile dask-image fpdf fpdf2`
 
 #### install pyroch
-`conda install pytorch torchvision torchaudio -c pytorch`
+`conda install -y -c pytorch pytorch torchvision torchaudio` <br />
 
 #### install pip packages
 `pip3 install --no-deps fabio`  <br />
