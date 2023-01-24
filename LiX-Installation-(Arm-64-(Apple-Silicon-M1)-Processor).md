@@ -24,14 +24,16 @@
 `gcc -v` <br />
 
 #### install conda packages
-`conda install -y -c conda-forge scipy h5py pandas matplotlib opencv scikit-learn seaborn pypdf2 mplcursors tifffile dask-image fpdf fpdf2`
-
-#### install pip packages
-`pip3 install --no-deps fabio`  <br />
-`pip3 install py4xs hdf5plugin ipywidgets jupyterlab ipympl plotly biopython nglview pystackreg` <br />
+`conda install -y -c conda-forge scipy h5py pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2`
 
 #### install pyroch
-`pip3 install torch torchvision torchaudio` <br />
+`conda install -y -c pytorch pytorch torchvision torchaudio` <br />
+
+#### install pip packages
+`pip install --no-deps fabio`  <br />
+`pip install py4xs hdf5plugin` <br />
+`pip install matplotlib jupyterlab ipywidgets ipympl seaborn mplcursors plotly biopython nglview pystackreg` <br />
+
 
 ######### CAUTION!
 #### remove the environment
