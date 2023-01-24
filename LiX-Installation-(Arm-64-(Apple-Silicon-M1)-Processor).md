@@ -31,7 +31,7 @@
 `pip3 install py4xs hdf5plugin ipywidgets jupyterlab ipympl plotly biopython nglview pystackreg` <br />
 
 #### install pyroch
-`pip install --pre torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/nightly/cpu`
+`conda install pytorch torchvision torchaudio -c pytorch`
 
 ######### CAUTION!
 #### remove the environment
