@@ -9,7 +9,6 @@
 7. `source activate pytorch_env`
 8. `python -c 'import torch; print(torch.cuda.is_available())'`
 
-### Exit discovery cluster and login again
 
 9. `conda create -n my_env --clone pytorch_env`
 10. `source activate my_env`
