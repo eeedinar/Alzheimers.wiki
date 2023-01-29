@@ -1,5 +1,5 @@
 1. `ssh -Y bashit.a@login.discovery.neu.edu`
-2. `conda create --name pytorch_env python=3.9 -y`
+2. `conda create --name pytorch_env python=3.8 -y`
 3. `source activate pytorch_env`
 4. `module load cuda/11.7`
 5. `conda install pytorch torchvision torchaudio pytorch-cuda=11.7 -c pytorch -c nvidia -y`
