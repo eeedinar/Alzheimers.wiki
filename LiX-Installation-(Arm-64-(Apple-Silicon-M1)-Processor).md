@@ -26,6 +26,9 @@
 #### install conda packages
 `conda install -y -c conda-forge scipy h5py pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2`
 
+#### install conda hdf5 extension for lz4
+conda install -c conda-forge hdf5-external-filter-plugins-lz4
+
 #### install pyroch
 `conda install -y -c pytorch pytorch torchvision torchaudio` <br />
 
