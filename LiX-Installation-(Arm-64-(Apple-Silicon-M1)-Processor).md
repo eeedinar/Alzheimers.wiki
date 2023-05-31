@@ -18,10 +18,14 @@
 `conda create -n py38 python=3.8 -y && conda activate py38`
 
 #### install packages check 
-(node >=14, npm>=6, gcc>= clang version 12.0.0) <br />
+(node >=14, npm>=6, gcc>= clang version 12.0.0 conda 23.5.0 pip 23.1.2) <br />
 `node -v` <br />
 `npm -v ` <br />
 `gcc -v` <br />
+`conda --version` <br />
+`pip --version` <br />
+
+
 
 #### install conda packages
 `conda install -y -c conda-forge scipy h5py hdf5plugin hdf5-external-filter-plugins-lz4 pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2`
