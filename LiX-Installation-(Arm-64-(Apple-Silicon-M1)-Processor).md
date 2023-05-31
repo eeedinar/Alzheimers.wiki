@@ -40,7 +40,4 @@
 #### remove the environment
 `conda env remove -n py38`
 
-### May fix javascript error
-``pip install --upgrade --force-reinstall matplotlib jupyterlab ipywidgets ipympl seaborn mplcursors plotly`
-
 First written on Feb 05, 2021
