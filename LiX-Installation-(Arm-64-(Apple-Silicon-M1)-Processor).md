@@ -14,7 +14,7 @@
 `source ~/.zshrc` <br />
 `brew install wget cmake` <br />
 
-#### creat py38 environment
+#### create py38 environment
 `conda create -n py38 python=3.8 -y && conda activate py38`
 
 #### install packages check 
