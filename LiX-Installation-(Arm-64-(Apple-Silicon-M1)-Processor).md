@@ -28,7 +28,7 @@
 
 
 #### install pyroch
-`conda install -y -c pytorch pytorch torchvision torchaudio` <br />
+`conda install pytorch::pytorch torchvision torchaudio -c pytorch` <br />
 
 #### install pip packages
 `pip install --no-deps fabio`  <br />
