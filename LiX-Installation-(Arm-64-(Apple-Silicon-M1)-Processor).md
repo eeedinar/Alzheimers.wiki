@@ -37,8 +37,7 @@
 #### install pip packages
 `pip install --no-deps fabio`  <br />
 `pip install py4xs` <br />
-`pip install matplotlib jupyterlab ipympl seaborn mplcursors plotly biopython nglview pystackreg` <br />
-`pip install -Iv ipywidgets==7.7`
+`pip install matplotlib jupyterlab ipympl ipywidgets seaborn mplcursors plotly biopython nglview pystackreg` <br />
 
 ######### CAUTION!
 #### remove the environment
