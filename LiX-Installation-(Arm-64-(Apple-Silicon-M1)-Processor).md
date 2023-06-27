@@ -43,4 +43,7 @@
 #### remove the environment
 `conda env remove -n py38`
 
+### jupyter-lab reset config
+`jupyter-lab --generate-config`
+
 First written on Feb 05, 2021
