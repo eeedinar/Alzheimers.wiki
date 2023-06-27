@@ -29,7 +29,7 @@
 
 #### install conda packages
 `conda install -y -c conda-forge scipy h5py hdf5plugin hdf5-external-filter-plugins-lz4 pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2`
-
+`conda install -n py38 -c conda-forge jupyterlab_widgets`
 
 #### install pyroch
 `pip3 install torch torchvision torchaudio` <br />
