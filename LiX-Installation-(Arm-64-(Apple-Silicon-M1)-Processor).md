@@ -46,4 +46,7 @@
 ### jupyter-lab reset config
 `jupyter-lab --generate-config`
 
+### jupyter labextension install
+`jupyter labextension install @jupyter-widgets/jupyterlab-manager jupyter-matplotlib`
+
 First written on Feb 05, 2021
