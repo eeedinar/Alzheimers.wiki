@@ -14,8 +14,8 @@
 `source ~/.zshrc` <br />
 `brew install wget cmake` <br />
 
-#### create py38 environment
-`conda create -n py38 python=3.8 -y && conda activate py38`
+#### create py3.11 environment
+`conda create -n py311 python=3.11 -y && conda activate py311`
 
 #### install packages check 
 (node >=18, npm>=9.5, gcc>= clang version 12.0.0 conda 23.5.0 pip 23.1.2) <br />
@@ -27,7 +27,7 @@
 
 
 #### install conda packages
-`conda install -y -c conda-forge scipy h5py hdf5plugin hdf5-external-filter-plugins-lz4 pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2 fabio py4xs matplotlib jupyterlab ipympl ipywidgets=7.7 seaborn mplcursors plotly biopython nglview pystackreg jupyterlab_widgets`
+`conda install -y -c conda-forge scipy h5py hdf5plugin hdf5-external-filter-plugins-lz4 pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2 fabio py4xs matplotlib jupyterlab ipympl ipywidgets seaborn mplcursors plotly biopython nglview pystackreg jupyterlab_widgets`
 
 #### install pyroch
 `pip3 install torch torchvision torchaudio`
