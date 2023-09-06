@@ -29,7 +29,7 @@
 #### install conda packages
 `conda install -y -c conda-forge h5py hdf5plugin hdf5-external-filter-plugins-lz4 pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2 fabio py4xs matplotlib jupyterlab ipympl ipywidgets seaborn mplcursors plotly biopython nglview pystackreg jupyterlab_widgets`
 
-### Scipy with HDBSCAN
+#### Scipy with HDBSCAN
 `pip install --pre --extra-index https://pypi.anaconda.org/scientific-python-nightly-wheels/simple scikit-learn`
 
 #### install pyroch
