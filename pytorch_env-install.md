@@ -15,6 +15,6 @@
 11. `module load cuda/11.7`
 11. `conda install -y -c conda-forge scipy h5py pandas opencv scikit-learn seaborn pypdf2 tifffile dask-image fpdf fpdf2 tqdm`
 12. `pip install --no-deps fabio`
-13. `pip install py4xs hdf5plugin openpyxl`
+13. `pip install h5py py4xs hdf5plugin openpyxl`
 14. `conda install -c anaconda scikit-learn`
 
